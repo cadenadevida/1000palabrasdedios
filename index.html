@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>1000 palabras de Dios</title>
 
-  <link rel="icon" href="favicon.svg">
-  
+<link rel="icon" href="favicon.svg">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -29,6 +29,13 @@
   button{font-family:inherit;font-size:20px;font-weight:700;
          padding:14px 44px;border-radius:14px;border:0;
          background:#e01e26;color:#fff;cursor:pointer}
+  .botones{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;
+           margin-top:34px}
+  .btn{display:inline-block;font-size:18px;font-weight:700;
+       padding:14px 28px;border-radius:14px;text-decoration:none}
+  .btn-pdf{background:#fff;color:#111}
+  .btn-amazon{background:#ff9900;color:#111}
+  .btn:hover{opacity:.9}
 </style>
 </head>
 <body>
@@ -62,12 +69,15 @@ function tirar(){
 }
 tirar();
 </script>
-<br />
-<p style="margin-top:34px">
-  <a href="dados10caras.pdf" download
-     style="color:#fff;font-size:18px">
-    Descargar dados (PDF)
+
+<div class="botones">
+  <a href="dados10caras.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-pdf">
+    Ver dados (PDF)
   </a>
-</p>
+  <a href="PEGA_AQUI_TU_ENLACE_DE_AMAZON" target="_blank" rel="noopener noreferrer sponsored" class="btn btn-amazon">
+    Ver el libro en Amazon
+  </a>
+</div>
+
 </body>
 </html>
