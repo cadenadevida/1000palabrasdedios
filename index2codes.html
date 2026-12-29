@@ -41,34 +41,9 @@
 <body>
   <h1>1000 PALABRAS de DIOS</h1>
 
-<h2>La respuesta es:</h2>
+<h2>Adquirir el libro:</h2>
 
-  <div class="dados" id="dados" onclick="tirar()"></div>
-  <div id="total"></div>
-  <button onclick="tirar()">Tirar</button>
-
-<script>
-function dadoSVG(){
-  return `<svg viewBox="0 0 200 160">
-    <polygon points="100,5 195,80 100,155 5,80" fill="#e01e26"/>
-    <polygon points="100,5 150,95 50,95" fill="#f21d25" stroke="#fff" stroke-width="3"/>
-    <polygon points="50,95 150,95 100,155" fill="#b3001b" stroke="#fff" stroke-width="3"/>
-    <polygon points="5,80 50,95 100,5" fill="#d90429" stroke="#fff" stroke-width="3"/>
-    <polygon points="195,80 150,95 100,5" fill="#d90429" stroke="#fff" stroke-width="3"/>
-  </svg>`;
-}
-function tirar(){
-  const dados=document.getElementById('dados');
-  dados.innerHTML=''; let numero='';
-  for(let i=0;i<3;i++){
-    const cifra = Math.floor(Math.random()*10); // 0 a 9
-    numero += cifra;
-    dados.innerHTML += `<div class="dado rodando">${dadoSVG()}<div class="numero">${cifra}</div></div>`;
-  }
-  document.getElementById('total').textContent = numero;
-}
-tirar();
-</script>
+  
 
 <div class="botones">
  <!-- <a href="runas.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-pdf">
